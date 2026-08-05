@@ -13,7 +13,7 @@ export default function About() {
                 </p>
 
                 <h2 className="text-5xl font-bold text-white mb-16">
-                    Data Analyst • BI Developer • Data Engineer
+                    Senior Data Engineer • AI Data Platforms • Cloud Architecture
                 </h2>
 
                 <div className="grid lg:grid-cols-2 gap-16 items-start">
@@ -25,23 +25,26 @@ export default function About() {
                         transition={{ duration: 0.6 }}
                     >
                         <p className="text-neutral-300 text-lg leading-relaxed mb-8">
-                            I am a Data Analytics graduate student at Illinois Institute of Technology
-                            with 3+ years of experience building analytics systems, ETL pipelines,
-                            dashboards, and machine learning solutions using SQL, Python, Power BI,
-                            Tableau, Azure, and cloud technologies.
+                            I am a Senior Data Engineer with 5+ years of experience designing
+                            cloud-native data platforms, scalable ETL/ELT pipelines, and
+                            AI-ready data architectures using Python, SQL, PySpark,
+                            Databricks, Apache Spark, AWS, and modern data engineering
+                            technologies.
                         </p>
 
                         <p className="text-neutral-300 text-lg leading-relaxed mb-8">
-                            Previously, I worked at Cognizant as a Programmer Analyst and Power BI
-                            Developer where I analyzed millions of records, improved reporting
-                            accuracy to 97%, automated reporting workflows, and developed scalable
-                            dashboards supporting operational and business decision-making.
+                            Currently at JPMorgan Chase, I build enterprise-scale data
+                            platforms powering Generative AI, Retrieval-Augmented Generation
+                            (RAG), fraud detection, credit risk analytics, and intelligent AI
+                            agents. My work focuses on data governance, semantic search,
+                            vector databases, metadata management, and enterprise MLOps.
                         </p>
 
                         <p className="text-neutral-300 text-lg leading-relaxed">
-                            My work focuses on transforming raw data into scalable analytics
-                            architectures and actionable business insights through modern data
-                            engineering, business intelligence, and machine learning practices.
+                            I enjoy solving complex data engineering challenges by building
+                            reliable, scalable, and AI-first data ecosystems that enable
+                            faster business decisions, trusted analytics, and production-ready
+                            machine learning solutions.
                         </p>
                     </motion.div>
 
@@ -65,11 +68,11 @@ export default function About() {
                                 </p>
 
                                 <p className="text-neutral-300">
-                                    M.S. in Data Analytics & Management
+                                    Master of Science in Information Technology and Management
                                 </p>
 
                                 <p className="text-neutral-500 text-sm">
-                                    Chicago, Illinois • Expected Dec 2025
+                                    Chicago, Illinois • Dec 2025
                                 </p>
                             </div>
 
@@ -79,53 +82,65 @@ export default function About() {
                                 </p>
 
                                 <p className="text-neutral-300">
-                                    B.S. in Computer Science & Engineering
+                                    Bachelor of Technology in Computer Science and Engineering
                                 </p>
 
                                 <p className="text-neutral-500 text-sm">
-                                    Hyderabad, India • 2020
+                                    Hyderabad, India • Oct 2020
                                 </p>
                             </div>
                         </div>
 
-                        {/* CERTIFICATIONS */}
+                        {/* EXPERTISE */}
                         <div className="border border-cyan-500/20 rounded-3xl p-8 bg-gradient-to-br from-[#111827] to-black">
                             <h3 className="text-2xl font-semibold text-white mb-6">
-                                Certifications
+                                Core Expertise
                             </h3>
 
                             <div className="space-y-4">
                                 <p className="text-neutral-300">
-                                    • Microsoft Certified: Power BI Data Analyst Associate
+                                    • AI Data Platforms & Generative AI
                                 </p>
 
                                 <p className="text-neutral-300">
-                                    • Microsoft Azure Fundamentals
+                                    • Databricks, Apache Spark, PySpark & Delta Lake
                                 </p>
 
                                 <p className="text-neutral-300">
-                                    • Accenture Data Analytics & Visualization Simulation
+                                    • AWS, Snowflake, BigQuery & Cloud Data Engineering
+                                </p>
+
+                                <p className="text-neutral-300">
+                                    • RAG, LangChain, LangGraph & Vector Search
+                                </p>
+
+                                <p className="text-neutral-300">
+                                    • Data Governance, MLOps & Enterprise Analytics
                                 </p>
                             </div>
                         </div>
 
-                        {/* LEADERSHIP */}
+                        {/* INTERESTS */}
                         <div className="border border-cyan-500/20 rounded-3xl p-8 bg-gradient-to-br from-[#111827] to-black">
                             <h3 className="text-2xl font-semibold text-white mb-6">
-                                Leadership & Activities
+                                Professional Interests
                             </h3>
 
                             <div className="space-y-4">
                                 <p className="text-neutral-300">
-                                    • Vice President — Student Government Association (SGA)
+                                    • Enterprise AI & Agentic Workflows
                                 </p>
 
                                 <p className="text-neutral-300">
-                                    • Operations Head — TEDxIllinoisTech
+                                    • Real-Time Data Streaming & Lakehouse Architecture
                                 </p>
 
                                 <p className="text-neutral-300">
-                                    • Passionate about analytics engineering, ML systems, and scalable data platforms
+                                    • Cloud-Native Data Engineering & Platform Design
+                                </p>
+
+                                <p className="text-neutral-300">
+                                    • Building Scalable, Secure & Intelligent Data Systems
                                 </p>
                             </div>
                         </div>

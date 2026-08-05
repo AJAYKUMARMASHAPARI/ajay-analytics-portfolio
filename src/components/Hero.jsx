@@ -15,7 +15,7 @@ export default function Hero() {
                         transition={{ duration: 0.8 }}
                     >
                         <p className="uppercase tracking-[0.3em] text-cyan-400 text-sm mb-6">
-                            Data Analytics Portfolio
+                            AI • Data Engineering • Cloud
                         </p>
 
                         <h1 className="text-6xl md:text-7xl font-bold text-white leading-tight mb-6">
@@ -23,15 +23,17 @@ export default function Hero() {
                         </h1>
 
                         <h2 className="text-2xl text-cyan-400 font-semibold mb-8">
-                            Data Analyst & BI Developer
+                            Senior Data Engineer • AI Data Platforms
                         </h2>
 
                         <p className="text-neutral-300 text-xl leading-relaxed max-w-2xl mb-10">
-                            I build analytics solutions, machine learning systems,
-                            ETL pipelines, and dashboards that transform raw data
-                            into scalable business insights.
+                            I build cloud-native data platforms, scalable ETL/ELT pipelines,
+                            AI-ready data architectures, and enterprise Generative AI
+                            solutions using Databricks, PySpark, Apache Spark, AWS,
+                            Snowflake, and modern data engineering technologies.
                         </p>
 
+                        {/* BUTTONS */}
                         <div className="flex gap-5 flex-wrap">
 
                             <a
@@ -48,6 +50,15 @@ export default function Hero() {
                                 Contact Me
                             </a>
 
+                            <a
+                                href="https://drive.google.com/file/d/1XuAT86Zt01VJ3hTBcV_DTn5D05aAWYbh/view?usp=sharing"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="border border-cyan-400 text-cyan-400 px-8 py-4 rounded-2xl hover:bg-cyan-400 hover:text-black transition"
+                            >
+                                View Resume
+                            </a>
+
                         </div>
                     </motion.div>
 
@@ -60,14 +71,15 @@ export default function Hero() {
                     >
                         <div className="relative">
 
-                            {/* GLOW */}
+                            {/* GLOW EFFECT */}
                             <div className="absolute inset-0 bg-cyan-400 blur-[120px] opacity-20 rounded-full"></div>
 
                             <img
                                 src={profileImage}
-                                alt="Ajay"
+                                alt="Ajay Mashapari"
                                 className="relative w-[420px] h-[420px] object-cover rounded-[3rem] border border-cyan-500/30 shadow-2xl"
                             />
+
                         </div>
                     </motion.div>
 
